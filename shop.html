@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Crimson+Text&family=Noto+Sans+JP:wght@100..900&family=Zen+Kaku+Gothic+New&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/concept.css" class="css">
+  <link rel="stylesheet" href="css/shop.css" class="css">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="header--flex">
+      <div class="logo">
+        <a href="index.html" class="logo__link">
+          <img src="img/logo.png" alt="#" class="logo__img">
+        </a>
+      </div>
+
+
+      <nav class="nav">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a href="concept.html" class="nav__link">
+              Concept
+            </a>
+          </li>
+
+          <li class="nav__item">
+            <a href="menu.html" class="nav__link">
+              Menu
+            </a>
+          </li>
+
+          <li class="nav__item">
+            <a href="news.html" class="nav__link">
+              News
+            </a>
+          </li>
+
+          <li class="nav__item">
+            <a href="shop.html" class="nav__link">
+              Shop Information
+            </a>
+          </li>
+
+          <li class="nav__item">
+            <a href="" class="nav__link">
+              Contact
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="hamburger hamburger-detail">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <div class="nav__mask"></div>
+
+  </header>
+
+  <main>
+    <section class="section--detail shop-detail">
+
+      <div class="mainVisual">
+        <div class="mainVisual__title">
+          <div class="page-title__mask"></div>
+          <h2 class="page-title">
+            <span class="page-title-main">Shop Information</span>
+            <span class="page-title__sub">お店について</span>
+          </h2>
+        </div>
+        <div class="mainVisual__ph">
+          <picture>
+            <source media="(max-width:779px)" srcset="img/shop_sp.jpg">
+            <source media="(min-width:780px)" srcset="img/shop_pc.jpg">
+            <img src="img/shop_sp.jpg" alt="">
+          </picture>
+        </div>
+      </div>
+      <div class="container">
+        <div class="wrapper">
+          <dl class="shop__list">
+            <dt>Adress</dt>
+            <dd>東京都神宮前1―2―3</dd>
+
+            <dt>Tel</dt>
+            <dd>03-1234-5678</dd>
+
+            <dt>Open</dt>
+            <dd>9:00 - 20:00</dd>
+
+            <dt>Close</dt>
+            <dd>月曜日・火曜日</dd>
+
+            <dt>Parking</dt>
+            <dd>専用駐車場（3台）</dd>
+          </dl>
+          <div class="map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5113.260359585405!2d139.9472381882558!3d35.86154374269514!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60189c8f9f3da48b%3A0x6fd09bebe50e132b!2z44CSMjc3LTA4NjMg5Y2D6JGJ55yM5p-P5biC6LGK5Zub5a2j77yS77yX77yZ4oiS77yT77yV!5e0!3m2!1sja!2sjp!4v1750905788596!5m2!1sja!2sjp"
+              width="100%" height="auto" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+
+
+        </div>
+      </div>
+
+    </section>
+
+
+  </main>
+  <footer class="footer">
+    <div class="wrapper footer__wrapper">
+
+      <ul class="footer__list">
+        <li class="footer__item">
+          <a href="concept.html"> <span class="footer__item-main">Concept</span>
+            <span class="footer__item-sub">私たちについて</span></a>
+
+        </li>
+
+        <li class="footer__item">
+          <a href="menu.html">
+            <span class="footer__item-main">Menu</span>
+            <span class="footer__item-sub">サービスについて</span>
+          </a>
+        </li>
+
+        <li class="footer__item">
+          <a href="news.html"><span class="footer__item-main">News</span>
+            <span class="footer__item-sub">お知らせ</span></a>
+        </li>
+
+        <li class="footer__item">
+          <a href="shop.html"> <span class="footer__item-main">Shop</span>
+            <span class="footer__item-sub">お店について</span></a>
+        </li>
+
+        <li class="footer__item">
+          <a href="contact.html">
+            <span class="footer__item-main">Contact</span>
+            <span class="footer__item-sub">お問い合わせ</span>
+          </a>
+        </li>
+      </ul>
+
+      <h1 class="logo">
+        <a href="index.html" class="logo__link">
+          <img src="img/Group 52.png" alt="#" class="logo__img">
+        </a>
+      </h1>
+    </div>
+    <p class="footer__text"><small>©︎ 2020 Hair Salon PAPAS</small></p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+
+</html>

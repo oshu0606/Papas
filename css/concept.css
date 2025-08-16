@@ -1,0 +1,121 @@
+body {
+  background: #fff;
+}
+
+
+.concept-wrapper {
+  padding: 0 32px;
+}
+
+.hamburger-detail span {
+  background: #000;
+}
+
+.nav__item>a {
+  color: #000;
+}
+
+.section--detail {
+  padding-bottom: 120px;
+}
+
+.mainVisual {
+  display: flex;
+  flex-direction: column-reverse;
+
+}
+
+.mainVisual__ph {
+  position: relative;
+  z-index: -10;
+  margin-left: 20%;
+  margin-top: 80px;
+}
+
+.mainVisual__ph img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  background-position: center;
+}
+
+.mainVisual__title {
+  width: max-content;
+  position: relative;
+  top: -50px;
+}
+
+@media(min-width:780px) {
+  .mainVisual__title {
+    width: 60%;
+  }
+}
+
+.page-title {
+  color: #000;
+  display: flex;
+  flex-direction: column;
+  padding: 24px 40px;
+  position: relative;
+  display: inline-block;
+}
+
+.page-title::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 80px;
+  position: absolute;
+  background-image: url("../img/アイコンはさみ.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  right: -40px;
+  top: 20px;
+}
+
+.mainVisual__title::before {
+  content: '';
+
+  display: block;
+  width: 1px;
+  height: 60%;
+  position: absolute;
+  background: #FA7414;
+  top: 32px;
+  left: 16px;
+}
+
+.page-title-main {
+  font-size: clamp(1.8rem, 3vw, 3rem);
+}
+
+.page-title__sub {
+  font-size: clamp(12px, 2vw, 16px);
+  margin-top: 5px;
+  display: block;
+}
+
+.page-title__mask {
+  width: calc(100% + 40px);
+  height: 100%;
+  background: #cccccc;
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0.8;
+  z-index: -1;
+}
+
+.concept__text {
+  color: #000;
+  text-align: center;
+  font-size: 16px;
+}
+
+.concept__text p:nth-child(2) {
+  margin-top: 32px;
+}
+
+.concept__text p:nth-child(3) {
+  margin-top: 32px;
+}
